@@ -15,5 +15,9 @@ Algorithm
 
 Base Conversion: Convert all values from their given bases to decimal
 Point Selection: Use the first k points for reconstruction
-Lagrange Interpolation: Calculate the polynomial's constant term using the formula:
+Lagrange Interpolation
+
+
+
+For running the code -> node index.js
 
