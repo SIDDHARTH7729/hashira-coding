@@ -1,0 +1,13 @@
+{
+  "name": "hashira-coding-test",
+  "version": "1.0.0",
+  "description": "Implemnetation of secret sharing scheme using Lagrange Interpolation",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
